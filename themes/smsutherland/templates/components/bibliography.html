@@ -4,12 +4,20 @@ replace(from="{", to="") |
 replace(from="}", to="") |
 replace(from="\\'e", to="é") |
 replace(from="\\'a", to="á") |
+replace(from="\\`e", to="è") |
+replace(from="\\\"O", to="Ö") |
+replace(from="\\\"o", to="ö") |
+replace(from="\\'c", to="ć") |
+replace(from="\\vs", to="š") |
 trim
 -%}
 {%- set name_parts = name | split(pat=",") -%}
 {{- name_parts | first -}}
 {%- for p in name_parts | last | split(pat=" ") -%}
-{%- if loop.index != 1 %} {{ p | trim | split(pat="") | nth(n=1) -}}.
+{%- if loop.index != 1 -%}
+{%- set name =  p | trim | split(pat="") | nth(n=1) -%}
+{%- if name != "" %} {{ name }}.
+{%- endif -%}
 {%- endif -%}
 {%- endfor -%}
 {% endcomponent %}
@@ -17,7 +25,7 @@ trim
 {% component bibentry(entry) %}
 {%- set author_limit = 6 -%}
 
-{%- set authors = entry.tags.author | split(pat="and") -%}
+{%- set authors = entry.tags.author | split(pat=" and ") -%}
 {%- if authors | length <= author_limit -%}
 
 {%- for author in authors -%}
@@ -53,6 +61,87 @@ trim
     <h2><a href="{{ get_url(path=bib_path) }}">References</a></h2>
     {%- endif -%}
     {{ loop.index }}. {{ <bibentry entry={ entry }/>-}}
+    <br>
+    {%- endfor -%}
+</section>
+{% endcomponent %}
+
+{% component bibentryyaml(entry) %}
+{%- set author_limit = 6 -%}
+
+{%- set authors = entry.author -%}
+{%- if authors is string -%}
+{%- set authors = [authors] -%}
+{%- endif -%}
+{%- if authors | length <= author_limit -%}
+
+{%- for author in authors -%}
+{{- <normalizedname name={ author }/> -}}
+{%- if loop.index != authors | length -%}, {% endif -%}
+{%- endfor -%}
+{%- else -%}
+{{- <normalizedname name={ authors | first } /> }}, et al.
+{%- endif -%}
+, {{ entry.date | str | split(pat="-") | first -}}
+
+{%- if "serial-number" in entry -%}
+{%- set num = entry["serial-number"] -%}
+{%- if "doi" in num -%}
+{%- set link = "https://doi.org/" ~ num.doi -%}
+{%- endif -%}
+{%- endif -%}
+{%- if entry["page-range"] is starting_with(pat="ascl:") -%}
+{%- set ascl = entry["page-range"] | trim_start(pat="ascl:") -%}
+{%- set link = "https://ascl.net/" ~ ascl -%}
+{%- endif -%}
+
+{%- if "parent" in entry -%}
+{%- set parent = entry.parent %},
+{% if link -%}
+<a href="{{ link }}">
+{%- endif -%}
+
+{%- if "volume" in parent -%}
+{{ parent.title }}, {{ parent.volume }}, {{ entry["page-range"] | str | split(pat="-") | first }}
+{%- elif parent.title == "arXiv" -%}
+arXiv:{{ entry["serial-number"].arxiv }}
+{%- elif parent.type == "book" -%}
+{{ parent.title }} {{ entry.publisher.location }}: {{ entry.publisher.name }}
+{%- elif parent.type == "proceedings" -%}
+{{ parent.title }} {{ parent.publisher.location }}: {{ parent.publisher.name }}
+{%- endif -%}
+
+{%- if link -%}
+</a>
+{%- endif -%}
+{%- endif -%}
+
+{%- if entry["page-range"] is starting_with(pat="ascl:") -%}
+{%- set ascl = entry["page-range"] | trim_start(pat="ascl:") -%}
+{%- set link = "https://ascl.net/" ~ ascl -%},
+<a href="{{ link }}">
+    ascl:{{ ascl }}
+</a>
+{%- endif -%}
+
+{% endcomponent %}
+
+{% component bibyaml(bib, bib_path) %}
+{%- set entries_per_page = 8 -%}
+{%- set entries = [<bibentryyaml entry={ entry }/> for entry in bib | values] -%}
+{%- for entry in entries | sort -%}
+{%- if (loop.index - 1) % entries_per_page == 0 -%}
+{%- if loop.index != 1 -%}
+<div style="text-align: center;">↓</div>
+</section>
+{%- endif -%}
+<section>
+    {%- if loop.index != 1 -%}
+    <div style="text-align: center;">↑</div>
+    {%- endif -%}
+    <h2><a href="{{ get_url(path=bib_path) }}">References</a></h2>
+    {%- endif -%}
+    {{ loop.index }}. {{ entry }}
     <br>
     {%- endfor -%}
 </section>
