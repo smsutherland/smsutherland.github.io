@@ -1,4 +1,6 @@
 @import "./palette.css";
+@import "/giallo-dark.css" (prefers-color-scheme: dark);
+@import "/giallo-light.css" (prefers-color-scheme: light);
 
 * {
   font-family: sans-serif;

@@ -7,5 +7,6 @@ build_search_index = false
 
 [markdown.highlighting]
 error_on_missing_language = true
-style = "inline"
-theme = "catppuccin-frappe"
+style = "class"
+dark_theme = "catppuccin-frappe"
+light_theme = "catppuccin-latte"
