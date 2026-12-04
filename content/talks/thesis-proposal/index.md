@@ -1,7 +1,6 @@
 +++
 title = "Thesis Proposal"
 date = 2026-12-04
-draft = true
 [extra]
 time = 45
 location = "University of Connecticut"
