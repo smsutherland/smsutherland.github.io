@@ -138,7 +138,7 @@ From [Wikimedia Commons](https://en.wikipedia.org/wiki/File:Lagrangian_vs_Euleri
 
 #### Lagrangian
 - Gadget (Springel+01)
-- Gizmo (Hopkins+17)
+- Gizmo (Hopkins+15)
 - **Swift** (Schaller+24)
 {{ <note n="Arepo is somewhere in the middle..."/> }}
 </div>
