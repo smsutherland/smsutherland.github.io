@@ -1,0 +1,471 @@
+FLAMINGO:
+  type: article
+  title: '{The FLAMINGO project: cosmological hydrodynamical simulations for large-scale structure and galaxy cluster surveys}'
+  author:
+  - Schaye, Joop
+  - Kugel, Roi
+  - Schaller, Matthieu
+  - Helly, John C.
+  - Braspenning, Joey
+  - Elbers, Willem
+  - McCarthy, Ian G.
+  - van Daalen, Marcel P.
+  - Vandenbroucke, Bert
+  - Frenk, Carlos S.
+  - Kwan, Juliana
+  - Salcido, Jaime
+  - Bahé, Yannick M.
+  - Borrow, Josh
+  - Chaikin, Evgenii
+  - Hahn, Oliver
+  - Huško, Filip
+  - Jenkins, Adrian
+  - Lacey, Cedric G.
+  - Nobels, Folkert S.~J.
+  date: 2023-12
+  page-range: 4978-5020
+  serial-number:
+    arxiv: '2306.04024'
+    doi: 10.1093/mnras/stad2419
+  parent:
+    type: periodical
+    title: MNRAS
+    issue: 4
+    volume: 526
+COLIBRE:
+  type: article
+  title: '{The COLIBRE project: cosmological hydrodynamical simulations of galaxy formation and evolution}'
+  author:
+  - Schaye, Joop
+  - Chaikin, Evgenii
+  - Schaller, Matthieu
+  - Ploeckinger, Sylvia
+  - Huško, Filip
+  - McGibbon, Robert J.
+  - Trayford, James W.
+  - Ben\́itez-Llambay, Alejandro
+  - Correa, Camila
+  - Frenk, Carlos S.
+  - Richings, Alexander J.
+  - Forouhar Moreno, Victor J.
+  - Bahé, Yannick M.
+  - Borrow, Josh
+  - Durrant, Anna
+  - Gebek, Andrea
+  - Helly, John C.
+  - Jenkins, Adrian
+  - Lacey, Cedric G.
+  - Ludlow, Aaron
+  - Nobels, Folkert S.~J.
+  date: 2026-05
+  page-range: stag375
+  serial-number:
+    arxiv: '2508.21126'
+    doi: 10.1093/mnras/stag375
+  parent:
+    type: periodical
+    title: MNRAS
+    issue: 1
+    volume: 548
+SIMBA:
+  type: article
+  title: 'SIMBA: Cosmological simulations with black hole growth and feedback'
+  author:
+  - Davé, Romeel
+  - Anglés-Alcázar, Daniel
+  - Narayanan, Desika
+  - Li, Qi
+  - Rafieferantsoa, Mika H.
+  - Appleby, Sarah
+  date: 2019-06
+  page-range: 2827-2849
+  serial-number:
+    arxiv: '1901.10203'
+    doi: 10.1093/mnras/stz937
+  parent:
+    type: periodical
+    title: MNRAS
+    issue: 2
+    volume: 486
+SWIFT:
+  type: article
+  title: 'SWIFT: A modern highly-parallel gravity and smoothed particle hydrodynamics solver for astrophysical and cosmological applications '
+  author:
+  - Schaller, Matthieu
+  - Borrow, Josh
+  - Draper, Peter W.
+  - Ivkovic, Mladen
+  - McAlpine, Stuart
+  - Vandenbroucke, Bert
+  - Bahé, Yannick
+  - Chaikin, Evgenii
+  - Chalk, Aidan B.~G.
+  - Chan, Tsang Keung
+  - Correa, Camila
+  - van Daalen, Marcel
+  - Elbers, Willem
+  - Gonnet, Pedro
+  - Hausammann, Lo\̈ic
+  - Helly, John
+  - Huško, Filip
+  - Kegerreis , Jacob A.
+  - Nobels, Folkert S.~J.
+  - Ploeckinger, Sylvia
+  - Revaz, Yves
+  - Roper, William J.
+  - Ruiz-Bonilla, Sergio
+  - Sandnes, Thomas D.
+  - Uyttenhove, Yolan
+  - Willis , James S.
+  - Xiang, Zhen
+  date: 2024-05
+  page-range: 2378-2419
+  serial-number:
+    arxiv: '2305.13380'
+    doi: 10.1093/mnras/stae922
+  parent:
+    type: periodical
+    title: MNRAS
+    issue: 2
+    volume: 530
+GIZMORelease:
+  type: article
+  title: '{A New Public Release of the GIZMO Code}'
+  author: Hopkins, Philip F.
+  date: 2017-12
+  page-range: arXiv:1712.01294
+  serial-number:
+    arxiv: '1712.01294'
+    doi: 10.48550/arXiv.1712.01294
+  parent:
+    type: periodical
+    title: arXiv
+GIZMO:
+  type: article
+  title: '{A new class of accurate, mesh-free hydrodynamic simulation methods}'
+  author: Hopkins, Philip F.
+  date: 2015-06
+  page-range: 53-110
+  serial-number:
+    arxiv: '1409.7395'
+    doi: 10.1093/mnras/stv195
+  parent:
+    type: periodical
+    title: MNRAS
+    issue: 1
+    volume: 450
+CAMELS:
+  type: article
+  title: 'The CAMELS Project: Cosmology and Astrophysics with Machine-learning Simulations'
+  author:
+  - Villaescusa-Navarro, Francisco
+  - Anglés-Alcázar, Daniel
+  - Genel, Shy
+  - Spergel, David N.
+  - Somerville, Rachel S.
+  - Dave, Romeel
+  - Pillepich, Annalisa
+  - Hernquist, Lars
+  - Nelson, Dylan
+  - Torrey, Paul
+  - Narayanan, Desika
+  - Li, Yin
+  - Philcox, Oliver
+  - La Torre, Valentina
+  - Maria Delgado, Ana
+  - Ho, Shirley
+  - Hassan, Sultan
+  - Burkhart, Blakesley
+  - Wadekar, Digvijay
+  - Battaglia, Nicholas
+  - Contardo, Gabriella
+  - Bryan, Greg L.
+  date: 2021-07
+  page-range: '71'
+  serial-number:
+    arxiv: '2010.00619'
+    doi: 10.3847/1538-4357/abf7ba
+  parent:
+    type: periodical
+    title: ApJ
+    issue: 1
+    volume: 915
+Subfind:
+  type: article
+  title: 'Populating a cluster of galaxies - I. Results at z=0'
+  author:
+  - Springel, Volker
+  - White, Simon D.~M.
+  - Tormen, Giuseppe
+  - Kauffmann, Guinevere
+  date: 2001-12
+  page-range: 726-750
+  serial-number:
+    arxiv: astro-ph/0012055
+    doi: 10.1046/j.1365-8711.2001.04912.x
+  parent:
+    type: periodical
+    title: MNRAS
+    issue: 3
+    volume: 328
+Rockstar:
+  type: article
+  title: '{The ROCKSTAR Phase-space Temporal Halo Finder and the Velocity Offsets of Cluster Cores}'
+  author:
+  - Behroozi, Peter S.
+  - Wechsler, Risa H.
+  - Wu, Hao-Yi
+  date: 2013-01
+  page-range: '109'
+  serial-number:
+    arxiv: '1110.4372'
+    doi: 10.1088/0004-637X/762/2/109
+  parent:
+    type: periodical
+    title: ApJ
+    issue: 2
+    volume: 762
+Velociraptor:
+  type: article
+  title: '{Hunting for galaxies and halos in simulations with VELOCIraptor}'
+  author:
+  - Elahi, Pascal J.
+  - Cañas, Rodrigo
+  - Poulton, Rhys J. ~J.
+  - Tobar, Rodrigo J.
+  - Willis, James S.
+  - Lagos, Claudia del P.
+  - Power, Chris
+  - Robotham, Aaron S.~G.
+  date: 2019-05
+  page-range: e021
+  serial-number:
+    arxiv: '1902.01010'
+    doi: 10.1017/pasa.2019.12
+  parent:
+    type: periodical
+    title: PASA
+    volume: 36
+HBT_HERONS:
+  type: article
+  title: '{Assessing subhalo finders in cosmological hydrodynamical simulations}'
+  author:
+  - Forouhar Moreno, Victor J.
+  - Helly, John
+  - McGibbon, Robert
+  - Schaye, Joop
+  - Schaller, Matthieu
+  - Han, Jiaxin
+  - Kugel, Roi
+  - Bahé, Yannick M.
+  date: 2025-10
+  page-range: 1339-1372
+  serial-number:
+    arxiv: '2502.06932'
+    doi: 10.1093/mnras/staf1478
+  parent:
+    type: periodical
+    title: MNRAS
+    issue: 2
+    volume: 543
+HBT+:
+  type: article
+  title: '{HBT+: an improved code for finding subhaloes and building merger trees in cosmological simulations}'
+  author:
+  - Han, Jiaxin
+  - Cole, Shaun
+  - Frenk, Carlos S.
+  - Benitez-Llambay, Alejandro
+  - Helly, John
+  date: 2018-02
+  page-range: 604-617
+  serial-number:
+    arxiv: '1708.03646'
+    doi: 10.1093/mnras/stx2792
+  parent:
+    type: periodical
+    title: MNRAS
+    issue: 1
+    volume: 474
+SOAP:
+  type: article
+  title: '{SOAP: A Python Package for Calculating the Properties of Galaxies and Halos Formed in Cosmological Simulations}'
+  author:
+  - McGibbon, Robert
+  - Helly, John
+  - Schaye, Joop
+  - Schaller, Matthieu
+  - Vandenbroucke, Bert
+  date: 2025-07
+  page-range: '8252'
+  serial-number:
+    arxiv: '2507.22669'
+    doi: 10.21105/joss.08252
+  parent:
+    type: periodical
+    title: The Journal of Open Source Software
+    issue: 111
+    volume: 10
+RP15:
+  type: article
+  title: '{An Objective Definition for the Main Sequence of Star-forming Galaxies}'
+  author:
+  - Renzini, Alvio
+  - Peng, Ying-jie
+  date: 2015-03
+  page-range: L29
+  serial-number:
+    arxiv: '1502.01027'
+    doi: 10.1088/2041-8205/801/2/L29
+  parent:
+    type: periodical
+    title: ApJ
+    issue: 2
+    volume: 801
+S+16:
+  type: article
+  title: '{Molecular and atomic gas along and across the main sequence of star-forming galaxies}'
+  author:
+  - Saintonge, Amelie
+  - Catinella, Barbara
+  - Cortese, Luca
+  - Genzel, Reinhard
+  - Giovanelli, Riccardo
+  - Haynes, Martha P.
+  - Janowiecki, Steven
+  - Kramer, Carsten
+  - Lutz, Katharina A.
+  - Schiminovich, David
+  - Tacconi, Linda J.
+  - Wuyts, Stijn
+  - Accurso, Gioacchino
+  date: 2016-10
+  page-range: 1749-1756
+  serial-number:
+    arxiv: '1607.05289'
+    doi: 10.1093/mnras/stw1715
+  parent:
+    type: periodical
+    title: MNRAS
+    issue: 2
+    volume: 462
+Athena++:
+  type: article
+  title: 'The Athena++ Adaptive Mesh Refinement Framework: Design and Magnetohydrodynamic Solvers'
+  author:
+  - Stone, James M.
+  - Tomida, Kengo
+  - White, Christopher J.
+  - Felker, Kyle G.
+  date: 2020-06
+  page-range: '4'
+  url: https://doi.org/10.3847%2F1538-4365%2Fab929b
+  serial-number:
+    doi: 10.3847/1538-4365/ab929b
+  parent:
+    type: periodical
+    title: The Astrophysical Journal Supplement Series
+    publisher: American Astronomical Society
+    issue: 1
+    volume: 249
+Ramses:
+  type: misc
+  title: '{RAMSES: A new N-body and hydrodynamical code}'
+  author: Teyssier, Romain
+  date: 2010-11
+  note: Astrophysics Source Code Library
+  page-range: ascl:1011.007
+Enzo:
+  type: article
+  title: '{ENZO: An Adaptive Mesh Refinement Code for Astrophysics}'
+  author:
+  - Bryan, Greg L.
+  - Norman, Michael L.
+  - O'Shea, Brian W.
+  - Abel, Tom
+  - Wise, John H.
+  - Turk, Matthew J.
+  - Reynolds, Daniel R.
+  - Collins, David C.
+  - Wang, Peng
+  - Skillman, Samuel W.
+  - Smith, Britton
+  - Harkness, Robert P.
+  - Bordner, James
+  - Kim, Ji-hoon
+  - Kuhlen, Michael
+  - Xu, Hao
+  - Goldbaum, Nathan
+  - Hummels, Cameron
+  - Kritsuk, Alexei G.
+  - Tasker, Elizabeth
+  - Skory, Stephen
+  - Simpson, Christine M.
+  - Hahn, Oliver
+  - Oishi, Jeffrey S.
+  - So, Geoffrey C.
+  - Zhao, Fen
+  - Cen, Renyue
+  - Li, Yuan
+  - Enzo Collaboration
+  date: 2014-04
+  page-range: '19'
+  serial-number:
+    arxiv: '1307.2265'
+    doi: 10.1088/0067-0049/211/2/19
+  parent:
+    type: periodical
+    title: ApJS
+    issue: 2
+    volume: 211
+Gadget1:
+  type: article
+  title: '{GADGET: a code for collisionless and gasdynamical cosmological simulations}'
+  author:
+  - Springel, Volker
+  - Yoshida, Naoki
+  - White, Simon D.~M.
+  date: 2001-04
+  page-range: 79-117
+  serial-number:
+    arxiv: astro-ph/0003162
+    doi: 10.1016/S1384-1076(01)00042-2
+  parent:
+    type: periodical
+    title: NewA
+    issue: 2
+    volume: 6
+Arepo:
+  type: article
+  title: '{E pur si muove: Galilean-invariant cosmological hydrodynamical simulations on a moving mesh}'
+  author: Springel, Volker
+  date: 2010-01
+  page-range: 791-851
+  serial-number:
+    arxiv: '0901.4107'
+    doi: 10.1111/j.1365-2966.2009.15715.x
+  parent:
+    type: periodical
+    title: MNRAS
+    issue: 2
+    volume: 401
+Athena:
+  type: article
+  title: '{Athena: A New Code for Astrophysical MHD}'
+  author:
+  - Stone, James M.
+  - Gardiner, Thomas A.
+  - Teuben, Peter
+  - Hawley, John F.
+  - Simon, Jacob B.
+  date: 2008-09
+  page-range: 137-177
+  serial-number:
+    arxiv: '0804.0402'
+    doi: 10.1086/588755
+  parent:
+    type: periodical
+    title: ApJS
+    issue: 1
+    volume: 178
+
