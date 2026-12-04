@@ -1166,7 +1166,7 @@ When halos merge, use what you know about previous halos to identify them as sub
 {% <columns ncol={2}> %}
 <div>
 
-### In post
+### After the fact
 - Finder can be completely independent of the simulation code
 - Requires (potentially very large) snapshots to be written
 </div>
@@ -1301,7 +1301,7 @@ How to properties of UTM and HERONS subhalos compare?
 
 {% <slide bonus={true}> %}
 ## SOAP
-Spherical Overdensity and Aperture Processor
+Spherical Overdensity and Aperture Processor (McGibbon+25)
 - Calculates halo/subhalo properties in a consistent way across multiple finders.
 - Could supplement the extremely small number of properties UTM calculates on its own.
 {% </slide> %}
